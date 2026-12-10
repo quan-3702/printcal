@@ -124,3 +124,11 @@ textarea { min-height: 70px; resize: vertical; }
 .addrow .ev-year { flex: 0 0 68px; width: 68px; }
 .events .evpic { flex: none; width: 30px; height: 30px; padding: 0; border-radius: 6px; overflow: hidden; display: flex; align-items: center; justify-content: center; border-color: var(--line); }
 .events .evpic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.swatch-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+#colorPick { width: 34px; height: 30px; padding: 0; border: 2px solid transparent; border-radius: 8px; background: none; cursor: pointer; }
+#colorPick.on { border-color: var(--ink, #111); }
+.blank-row { display: flex; flex-direction: column; gap: 4px; margin: 2px 0 8px; }
+.blank-line { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 13px; }
+.blank-line span { flex: 1; }
+.blank-line button { padding: 3px 9px; font-size: 12px; }

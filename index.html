@@ -84,8 +84,10 @@
       </div>
       <div class="two">
         <label class="field">Lettering<select id="font"><option value="sans">Modern</option><option value="serif">Classic</option></select></label>
-        <div class="field">Color<div id="swatches" class="swatches"></div></div>
+        <div class="field">Color<div class="swatch-row"><div id="swatches" class="swatches"></div><input id="colorPick" type="color" value="#9f1239" title="Pick any colour" aria-label="Pick any colour"></div></div>
       </div>
+      <label class="field">Empty days at the start and end of the month<select id="emptyStyle"><option value="grey">Grey</option><option value="white">White</option><option value="tint">Light shade of my colour (Pro)</option><option value="photo">A photo (Pro)</option></select></label>
+      <div id="blankRow" class="blank-row" hidden></div>
       <label class="field">Text size in the day boxes<select id="textSize"><option value="sm">Small</option><option value="md">Normal</option><option value="lg">Large</option><option value="xl">Extra large</option></select></label>
       <label class="field">Holidays &amp; special days<select id="holidays"></select></label>
       <label class="check"><input id="lunar" type="checkbox"> Show lunar dates (âm lịch / 农历)</label>
