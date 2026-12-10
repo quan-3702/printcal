@@ -85,6 +85,7 @@
         <label class="field">Lettering<select id="font"><option value="sans">Modern</option><option value="serif">Classic</option></select></label>
         <div class="field">Color<div id="swatches" class="swatches"></div></div>
       </div>
+      <label class="field">Text size in the day boxes<select id="textSize"><option value="sm">Small</option><option value="md">Normal</option><option value="lg">Large</option><option value="xl">Extra large</option></select></label>
       <label class="field">Holidays &amp; special days<select id="holidays"></select></label>
       <label class="check"><input id="lunar" type="checkbox"> Show lunar dates (âm lịch / 农历)</label>
       </div>
@@ -115,6 +116,20 @@
       <p class="hint">Year (optional): the calendar shows the age or the years married, e.g. 🎂 Emma (8). 📷 puts a photo in that day's box<span class="pro-only"> (Pro)</span>.</p>
       <ul id="events" class="events"></ul>
       <p id="countLine" class="hint"></p>
+
+      <h2>Coloured days <span class="badge pro-only">PRO</span></h2>
+      <div class="two">
+        <label class="field">First day<input id="rgFrom" type="date"></label>
+        <label class="field">Last day<input id="rgTo" type="date"></label>
+      </div>
+      <div class="addrow">
+        <input id="rgName" type="text" maxlength="30" placeholder="Name, e.g. School holidays">
+        <select id="rgColor" aria-label="Colour"><option value="yellow">Yellow</option><option value="green">Green</option><option value="blue">Blue</option><option value="pink">Pink</option><option value="purple">Purple</option><option value="orange">Orange</option><option value="grey">Grey</option></select>
+        <button id="rgAdd" class="primary">Add</button>
+      </div>
+      <p class="hint">Colours the background of those days – school holidays, a trip, exam weeks. The name is shown on the first day.</p>
+      <ul id="ranges" class="events"></ul>
+      <p id="rangeHint" class="hint"></p>
       </div>
       <p class="fb-note">💬 Something not working the way you want? Tell me – <a href="mailto:thequan03072002@gmail.com?subject=PrintCal%20feedback">thequan03072002@gmail.com</a>. I read every message and improve the app.</p>
     </aside>
