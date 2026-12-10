@@ -1,4 +1,4 @@
-const CACHE = 'printcal-v17';
+const CACHE = 'printcal-v18';
 const ASSETS = ['./', 'index.html', 'help.html', 'help-1.jpg', 'style.css', 'app.js', 'rate.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-512-maskable.png', 'privacy.html'];
 
 self.addEventListener('install', (e) => {
