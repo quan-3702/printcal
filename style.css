@@ -132,3 +132,4 @@ textarea { min-height: 70px; resize: vertical; }
 .blank-line { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 13px; }
 .blank-line span { flex: 1; }
 .blank-line button { padding: 3px 9px; font-size: 12px; }
+.stk { width: 40px; height: 28px; object-fit: contain; vertical-align: middle; background: repeating-conic-gradient(#ddd 0 25%, #fff 0 50%) 0 0/8px 8px; border-radius: 4px; }
