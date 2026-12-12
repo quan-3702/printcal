@@ -92,6 +92,7 @@
       </div>
       <label class="field">Empty days at the start and end of the month<select id="emptyStyle"><option value="grey">Grey</option><option value="white">White</option><option value="tint">Light shade of my colour (Pro)</option><option value="photo">A photo (Pro)</option></select></label>
       <div id="blankRow" class="blank-row" hidden></div>
+      <label class="check"><input id="bigIcons" type="checkbox"> Big icons in the day boxes (🎂 cake, 🎓, 🎄…) <span class="badge pro-only">PRO</span></label>
       <label class="field">Text size in the day boxes<select id="textSize"><option value="sm">Small</option><option value="md">Normal</option><option value="lg">Large</option><option value="xl">Extra large</option></select></label>
       <label class="field">Holidays &amp; special days<select id="holidays"></select></label>
       <label class="check"><input id="lunar" type="checkbox"> Show lunar dates (âm lịch / 农历)</label>
@@ -114,7 +115,7 @@
       <div class="three">
         <select id="evMonth" aria-label="Month"></select>
         <input id="evDay" type="text" inputmode="numeric" maxlength="2" placeholder="Day" aria-label="Day">
-        <select id="evType" aria-label="Type"><option value="b">🎂 Birthday</option><option value="a">♥ Anniversary</option><option value="o">• Other</option></select>
+        <select id="evType" aria-label="Type"><option value="b">🎂 Birthday</option><option value="a">♥ Anniversary</option><option value="w">💍 Wedding</option><option value="g">🎓 Graduation</option><option value="p">🎉 Party</option><option value="t">✈️ Trip</option><option value="h">🏖️ Holiday</option><option value="x">🎄 Christmas</option><option value="s">⚽ Sport</option><option value="d">🩺 Doctor</option><option value="k">🐾 Pet</option><option value="m">🕯️ Remembrance</option><option value="c">📚 School</option><option value="j">💼 Work</option><option value="o">• Other</option></select>
       </div>
       <div class="addrow">
         <input id="evText" type="text" maxlength="40" placeholder="Name or event, e.g. Grandma Rose">
