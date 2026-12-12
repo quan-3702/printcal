@@ -26,8 +26,8 @@
       <button id="pdfBtn">📄 Save as a PDF <span class="badge pro-only">PRO</span></button>
       <button id="yearBtn">Print the whole year on one page <span class="badge pro-only">PRO</span></button>
       <button id="kinBtn">Add birthdays from a Kinleaf family tree backup…</button>
-      <button id="backupBtn">Save a backup file</button>
-      <button id="restoreFileBtn">Open a backup file…</button>
+      <button id="backupBtn">💾 Save this calendar to a file (to edit later or on another PC)</button>
+      <button id="restoreFileBtn">📂 Open a calendar file…</button>
       <button id="sampleBtn">Load the sample calendar</button>
       <button id="clearBtn" class="danger">Start a new empty calendar…</button>
       <a href="help.html" target="_blank" rel="noopener">❓ How to use PrintCal</a>
@@ -43,6 +43,10 @@
 
   <main class="layout">
     <aside class="left">
+      <div class="field">My calendars <span class="badge pro-only">PRO</span>
+        <div class="cal-row"><select id="calSel" aria-label="Calendar"></select><button id="calNew" class="ghost" title="Start another calendar">＋ New</button></div>
+        <div class="cal-row small-btns"><button id="calRen" class="ghost">Rename</button><button id="calCopy" class="ghost">Copy</button><button id="calDel" class="ghost">Delete</button></div>
+      </div>
       <div class="field">What to make<div id="makeSeg" class="seg"><button data-v="calendar">📅 Calendar</button><button data-v="card">💌 Card</button><button data-v="tags">🎁 Tags</button></div></div>
       <div id="cardBox" hidden>
         <h2>Words</h2>
@@ -140,7 +144,8 @@
         <button id="stkOne" class="ghost">＋ This month</button>
         <button id="stkAll" class="ghost">＋ Every month</button>
       </div>
-      <p class="hint">Add your club or company logo, or any picture (PNG or JPG). Drag it on the page to move it; drag the blue square at its corner to change the size.</p>
+      <button id="stkMove" class="ghost" hidden>✋ Move or remove pictures</button>
+      <p class="hint">Add your club or company logo, or any picture (PNG or JPG). Click <b>✋ Move or remove pictures</b>, then drag a picture to move it, drag the blue square to change its size, or click the red ✕ to remove it.</p>
       <ul id="stickers" class="events"></ul>
       </div>
       <p class="fb-note">💬 Something not working the way you want? Tell me – <a href="mailto:thequan03072002@gmail.com?subject=PrintCal%20feedback">thequan03072002@gmail.com</a>. I read every message and improve the app.</p>
