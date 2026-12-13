@@ -81,6 +81,16 @@
         <select id="layout"><option value="photo">Photo on top, month below</option><option value="grid">Big month grid, no photo</option><option value="split">Hanging: photo page above, month page below (landscape)</option></select></label>
       <label class="check"><input id="coverOn" type="checkbox"> Add a cover page <span class="badge pro-only">PRO</span></label>
       <label id="coverRow" class="field" hidden>Cover title<input id="coverTitle" type="text" maxlength="40" placeholder="e.g. The Carter Family"></label>
+      <label class="check"><input id="backOn" type="checkbox"> Add a back page (after the last month) <span class="badge pro-only">PRO</span></label>
+      <div id="backRow" hidden>
+        <label class="field">Back page title<input id="backTitle" type="text" maxlength="60" placeholder="e.g. Riverside Camera Club"></label>
+        <label class="field">Back page text – club information, contacts, thanks…<textarea id="backText" rows="6" maxlength="1500" placeholder="Meetings every Tuesday at 7.30 pm&#10;Village Hall, Main Street&#10;New members always welcome!"></textarea></label>
+        <div class="two">
+          <label class="field">Text lines<select id="backAlign"><option value="center">Centred</option><option value="left">Left</option></select></label>
+          <label class="check"><input id="backPhoto" type="checkbox"> A photo at the top</label>
+        </div>
+        <label class="check"><input id="backCredit" type="checkbox"> Small line “Calendar made with PrintCal”</label>
+      </div>
       <div class="two">
         <label class="field">Week starts on<select id="weekStart"><option value="0">Sunday</option><option value="1">Monday</option></select></label>
         <label class="field">Language<select id="locale">
@@ -147,6 +157,7 @@
         <button id="stkOne" class="ghost">＋ This month</button>
         <button id="stkAll" class="ghost">＋ Every month</button>
         <button id="stkCover" class="ghost">＋ Cover page</button>
+        <button id="stkBack" class="ghost">＋ Back page</button>
       </div>
       <button id="stkMove" class="ghost" hidden>✋ Move or remove pictures</button>
       <p class="hint">Add your club or company logo, or any picture (PNG or JPG). Click <b>✋ Move or remove pictures</b>, then drag a picture to move it, drag the blue square to change its size, or click the red ✕ to remove it.</p>
